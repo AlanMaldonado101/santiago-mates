@@ -82,7 +82,7 @@ export const FormCheckout = () => {
 								className='soft-input w-full px-3 py-2 text-sm text-[#292524] focus:outline-none'
 								{...register('country')}
 							>
-								<option value='Chile'>Chile</option>
+								<option value='Argentina'>Argentina</option>
 							</select>
 							<div className='flex items-center justify-end text-[11px] text-[#64748b]'>
 								<span>Solo envíos nacionales por ahora</span>

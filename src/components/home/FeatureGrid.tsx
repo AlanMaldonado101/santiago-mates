@@ -1,40 +1,39 @@
+const features = [
+	{
+		icon: 'local_shipping',
+		title: 'Despachos Express',
+		desc: 'Entregas el mismo día en CABA y despachos a todo Argentina en 48h.',
+	},
+	{
+		icon: 'verified_user',
+		title: 'Calidad Premium',
+		desc: 'Seleccionamos los mejores cueros y maderas para una experiencia única.',
+	},
+	{
+		icon: 'eco',
+		title: 'Sustentabilidad',
+		desc: 'Promovemos el uso de materiales naturales y biodegradables.',
+	},
+];
+
 export const FeatureGrid = () => {
 	return (
-		<section className="border-t border-primary/10 py-12">
+		<section className="border-t border-b border-[#E2CAA8]/30 py-12 bg-white">
 			<div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 				<div className="grid grid-cols-1 gap-8 text-center md:grid-cols-3">
-					<div className="p-6">
-						<span className="material-icons-outlined mb-4 text-4xl text-primary">
-							local_shipping
-						</span>
-						<h4 className="mb-2 text-lg font-bold">Envío rápido</h4>
-						<p className="text-sm text-slate-500">
-							Envío el mismo día en pedidos antes de las 14h.
-						</p>
-					</div>
-					<div className="p-6">
-						<span className="material-icons-outlined mb-4 text-4xl text-primary">
-							verified_user
-						</span>
-						<h4 className="mb-2 text-lg font-bold">
-							Pago seguro
-						</h4>
-						<p className="text-sm text-slate-500">
-							Compra con confianza con checkout cifrado.
-						</p>
-					</div>
-					<div className="p-6">
-						<span className="material-icons-outlined mb-4 text-4xl text-primary">
-							sentiment_very_satisfied
-						</span>
-						<h4 className="mb-2 text-lg font-bold">
-							Garantía de satisfacción
-						</h4>
-						<p className="text-sm text-slate-500">
-							Devoluciones fáciles en 30 días si no estás
-							conforme.
-						</p>
-					</div>
+					{features.map(feat => (
+						<div key={feat.title} className="flex flex-col items-center px-4">
+							<span className="material-icons-outlined mb-4 text-3xl text-[#3B2410]">
+								{feat.icon}
+							</span>
+							<h4 className="mb-2 text-base font-bold text-[#1A0F07]">
+								{feat.title}
+							</h4>
+							<p className="text-sm leading-relaxed text-[#6B5744] max-w-xs">
+								{feat.desc}
+							</p>
+						</div>
+					))}
 				</div>
 			</div>
 		</section>

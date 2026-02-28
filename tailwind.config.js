@@ -4,12 +4,14 @@ export default {
 	theme: {
 		extend: {
 			colors: {
-				primary: '#424874',
-				'accent-pink': '#D9ACF5',
-				'accent-peach': '#FFCEFE',
-				'accent-blue': '#bbb9e9',
-				'background-light': '#F4EEFF',
-				'background-dark': '#120f23',
+				primary: '#5C3D1E',
+				'primary-light': '#7A5230',
+				'accent-cream': '#F5ECD7',
+				'accent-tan': '#C4965A',
+				'accent-sand': '#EDD9AB',
+				'accent-green': '#4A6741',
+				'background-light': '#FAF6F0',
+				'background-dark': '#1A0F07',
 			},
 			container: {
 				center: true,
@@ -17,7 +19,8 @@ export default {
 			},
 			fontFamily: {
 				montserrat: ['Montserrat', 'sans-serif'],
-				display: ['Plus Jakarta Sans', 'sans-serif'],
+				display: ['Lato', 'sans-serif'],
+				serif: ['Playfair Display', 'serif'],
 			},
 			borderRadius: {
 				DEFAULT: '0.5rem',

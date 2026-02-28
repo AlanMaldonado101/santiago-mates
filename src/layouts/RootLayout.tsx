@@ -30,13 +30,13 @@ export const RootLayout = () => {
 
 	if (authLayout) {
 		return (
-			<div className="login-page-bg flex min-h-screen flex-col font-display text-[#292524]">
+			<div className="login-page-bg flex min-h-screen flex-col font-display text-[#1A0F07]">
 				<div className="flex min-h-screen items-center justify-center overflow-y-auto py-8 px-4">
 					<Outlet />
 				</div>
 				<footer className="pointer-events-none fixed bottom-4 left-0 w-full text-center">
-					<p className="text-xs font-medium uppercase tracking-widest text-[#292524]/40">
-						© 2024 Tiendita Jireh • Hecho para celebrar
+					<p className="text-xs font-medium uppercase tracking-widest text-[#5C3D1E]/40">
+						© 2024 SantiagoMates
 					</p>
 				</footer>
 				{isSheetOpen && <Sheet />}
@@ -45,7 +45,7 @@ export const RootLayout = () => {
 	}
 
 	return (
-		<div className="flex min-h-screen flex-col font-display text-slate-800 transition-colors duration-300">
+		<div className="flex min-h-screen flex-col font-display text-[#1A0F07] bg-[#FAF6F0] transition-colors duration-300">
 			<Navbar />
 
 			{pathname === '/' && <Banner />}

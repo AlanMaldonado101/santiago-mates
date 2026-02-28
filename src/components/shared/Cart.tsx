@@ -80,14 +80,14 @@ export const Cart = () => {
 					<div className='mt-4 p-7'>
 						<Link
 							to='/checkout'
-							className='w-full bg-black text-white py-3.5 rounded-full flex items-center justify-center gap-3'
+							className='w-full bg-primary text-white py-3.5 rounded-full flex items-center justify-center gap-3 font-semibold hover:bg-primary-light transition-colors'
 						>
 							<RiSecurePaymentLine size={24} />
 							Continuar con la compra
 						</Link>
 
 						<button
-							className='mt-3 w-full text-black border border-black rounded-full py-3'
+							className='mt-3 w-full text-primary border border-primary/30 rounded-full py-3 hover:bg-primary/5 transition-colors'
 							onClick={cleanCart}
 						>
 							Limpiar Carrito
@@ -96,15 +96,16 @@ export const Cart = () => {
 				</>
 			) : (
 				<div className='flex flex-col items-center justify-center h-full gap-7'>
-					<p className='text-sm font-medium tracking-tight'>
-						Su carro esta vacío
+					<span className='material-icons-outlined text-6xl text-primary/20'>shopping_bag</span>
+					<p className='text-sm font-medium tracking-tight text-[#6B5744]'>
+						Tu carrito está vacío
 					</p>
 					<Link
 						to='/productos'
-						className='py-4 bg-black rounded-full text-white px-7 text-xs uppercase tracking-widest font-semibold'
+						className='py-3 bg-primary rounded-full text-white px-7 text-sm font-semibold hover:bg-primary-light transition-colors'
 						onClick={closeSheet}
 					>
-						Empezar a comprar
+						Ver productos
 					</Link>
 				</div>
 			)}

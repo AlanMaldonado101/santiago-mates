@@ -398,7 +398,7 @@ export const getMercadoPagoOrderById = async (orderId: string) => {
 			city: buyerData.address.city,
 			state: buyerData.address.state,
 			postalCode: buyerData.address.zipCode,
-			country: 'Chile',
+			country: 'Argentina',
 		},
 		orderItems: items.map(item => ({
 			quantity: item.quantity,

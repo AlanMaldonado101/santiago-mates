@@ -56,10 +56,9 @@ export const DashboardLayout = () => {
 	if (!session) return <Navigate to="/login" replace />;
 
 	return (
-		<div className='flex bg-gray-100 min-h-screen font-montserrat'>
+		<div className="flex min-h-screen bg-[#F5F5F0]">
 			<Sidebar />
-
-			<main className='container m-5 mt-7 flex-1 text-slate-800 ml-[140px] lg:ml-[270px]'>
+			<main className="ml-[220px] flex-1 p-8 text-[#1A0F07]">
 				<Outlet />
 			</main>
 		</div>

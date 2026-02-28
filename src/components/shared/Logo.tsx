@@ -8,20 +8,23 @@ export const Logo = ({ isDashboard }: Props) => {
 	return (
 		<Link
 			to="/"
-			className={`flex flex-shrink-0 items-center gap-3 transition-all ${
-				isDashboard ? 'hover:scale-105' : ''
-			}`}
+			className={`flex flex-shrink-0 items-center gap-2 transition-all ${isDashboard ? 'hover:scale-105' : ''
+				}`}
 		>
-			<div className="flex h-12 w-12 items-center justify-center overflow-hidden sm:h-14 sm:w-14">
+			<div className="flex h-10 w-10 items-center justify-center overflow-hidden sm:h-12 sm:w-12">
 				<img
-					src="/logo-jireh.png"
-					alt="Logo Tiendita Jireh"
+					src="/logo-santiago.png"
+					alt="SantiagoMates"
 					className="h-full w-full object-contain"
+					onError={(e) => {
+						// fallback: show logo-jireh if santiago not found yet
+						(e.target as HTMLImageElement).src = '/logo-jireh.png';
+					}}
 				/>
 			</div>
 			{isDashboard && (
-				<span className="text-2xl font-extrabold tracking-tight text-primary">
-					Tiendita Jireh
+				<span className="text-xl font-bold tracking-tight text-primary font-serif">
+					SantiagoMates
 				</span>
 			)}
 		</Link>
