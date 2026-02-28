@@ -1,8 +1,6 @@
 <div align="center">
 
-  <img src="public/logo-jireh.png" alt="Tiendita Jireh" width="120" />
-
-  <h1>🛍️ Tiendita Jireh</h1>
+  <h1>🧉 SantiagoMates</h1>
 
   <p><strong>E-commerce moderno construido con React, TypeScript y Supabase</strong></p>
 
@@ -16,7 +14,7 @@
 
   <p>
     <a href="#-características">Características</a> •
-    <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
+    <a href="#️-tech-stack">Tech Stack</a> •
     <a href="#-inicio-rápido">Inicio Rápido</a> •
     <a href="#-estructura-del-proyecto">Estructura</a> •
     <a href="#-variables-de-entorno">Configuración</a>
@@ -66,8 +64,8 @@ TipTap Editor     ─                 ─                 ─
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/AlanMaldonado101/ecommerce.git
-cd ecommerce
+git clone https://github.com/AlanMaldonado101/santiago-mates.git
+cd santiago-mates
 ```
 
 ### 2. Instalar dependencias
@@ -87,21 +85,7 @@ VITE_SUPABASE_API_KEY=tu_anon_public_key
 
 > Obtené ambos valores en [Supabase Dashboard](https://supabase.com/dashboard) → tu proyecto → **Settings** → **API**
 
-### 4. Configurar Supabase
-
-Ejecutá las migraciones SQL en el **SQL Editor** de Supabase:
-
-```
-supabase/migrations/
-├── 001_initial_schema.sql
-├── 002_...
-├── 003_...
-└── 004_add_new_fields.sql
-```
-
-Luego, configurá las políticas RLS con los archivos `.sql` de la raíz del proyecto.
-
-### 5. Ejecutar en desarrollo
+### 4. Ejecutar en desarrollo
 
 ```bash
 npm run dev
@@ -141,25 +125,6 @@ src/
 | `VITE_SUPABASE_API_KEY` | Clave pública anon de Supabase |
 | `VITE_MERCADOPAGO_PUBLIC_KEY` | Clave pública de Mercado Pago (TEST-* para pruebas) |
 
-### Credenciales de Prueba de Mercado Pago
-
-Para desarrollo y testing, usa las siguientes credenciales:
-
-- **Public Key (Frontend)**: `TEST-18294faa-6945-4f1e-ab29-4647f2c4d5df`
-- **Access Token (Backend/Edge Functions)**: Configurar en Supabase Secrets (ver sección de Supabase Secrets)
-
-#### Tarjetas de Prueba
-
-Mercado Pago proporciona tarjetas de prueba para simular diferentes escenarios:
-
-| Escenario | Tarjeta | CVV | Fecha |
-|-----------|---------|-----|-------|
-| Pago aprobado | 5031 7557 3453 0604 | 123 | 11/25 |
-| Fondos insuficientes | 5031 4332 1540 6351 | 123 | 11/25 |
-| Rechazado por datos inválidos | 5031 4418 2388 6781 | 123 | 11/25 |
-
-> ⚠️ **Importante**: Estas credenciales son solo para pruebas. Para producción, debes obtener tus propias credenciales en [Mercado Pago Developers](https://www.mercadopago.com.ar/developers).
-
 ### Configuración de Supabase Secrets
 
 Las Edge Functions requieren secretos configurados en Supabase:
@@ -168,24 +133,10 @@ Las Edge Functions requieren secretos configurados en Supabase:
 2. Navega a **Edge Functions** → **Secrets**
 3. Agrega los siguientes secretos:
 
-| Secret | Valor | Descripción |
-|--------|-------|-------------|
-| `MERCADOPAGO_ACCESS_TOKEN` | Tu access token de MP | Token privado para API de Mercado Pago |
-| `FRONTEND_URL` | `http://localhost:5173` (dev) o tu URL de producción | URL base para redirecciones de pago |
-
-Para configurar secretos desde CLI:
-
-```bash
-# Instalar Supabase CLI
-npm install -g supabase
-
-# Login
-supabase login
-
-# Configurar secretos
-supabase secrets set MERCADOPAGO_ACCESS_TOKEN=your_access_token
-supabase secrets set FRONTEND_URL=http://localhost:5173
-```
+| Secret | Descripción |
+|--------|-------------|
+| `MERCADOPAGO_ACCESS_TOKEN` | Token privado para API de Mercado Pago |
+| `FRONTEND_URL` | URL base para redirecciones de pago |
 
 ## 📜 Scripts Disponibles
 
@@ -195,6 +146,7 @@ supabase secrets set FRONTEND_URL=http://localhost:5173
 | `npm run build` | Build de producción |
 | `npm run preview` | Preview del build |
 | `npm run lint` | Lint con ESLint |
+| `npm run test` | Ejecutar tests |
 
 ## 🗄️ Base de Datos
 
@@ -209,14 +161,13 @@ El proyecto usa **Supabase** (PostgreSQL) con las siguientes tablas principales:
 - `product_occasions` — Relación muchos-a-muchos entre productos y ocasiones
 - `orders` / `order_items` — Pedidos y sus ítems
 - `customers` — Datos del cliente
-- `andresses` — Direcciones de envío
+- `addresses` — Direcciones de envío
 - `user_roles` — Roles de usuario (admin, customer)
 
-> ⚠️ Row Level Security (RLS) está habilitado. Consultá los archivos `supabase-rls-*.sql` para las políticas de seguridad.
+> ⚠️ Row Level Security (RLS) está habilitado en todas las tablas.
 
 ---
 
 <div align="center">
   <p>Hecho con ❤️ por <a href="https://github.com/AlanMaldonado101">Alan Maldonado</a></p>
-</div>#   s a n t i a g o - m a t e s  
- 
+</div>
